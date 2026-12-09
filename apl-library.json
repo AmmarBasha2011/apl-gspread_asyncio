@@ -1,20 +1,20 @@
 {
-  "name": "gspread_asyncio",
-  "package": "gspread_asyncio",
-  "version": "1.0.0",
-  "title": "مكتبة gspread_asyncio — مكتبة gspread_asyncio للغة APL للغة APL",
-  "description": "مكتبة gspread_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة gspread_asyncio.",
-  "entry": "gspread_asyncio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gspread_asyncio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gspread_asyncio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gspread_asyncio"
+ "name": "gspread_asyncio",
+ "package": "gspread_asyncio",
+ "version": "1.0.0",
+ "title": "مكتبة gspread_asyncio للغة APL",
+ "description": "مكتبة gspread_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة gspread_asyncio.",
+ "entry": "gspread_asyncio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gspread_asyncio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gspread_asyncio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gspread_asyncio"
 }
